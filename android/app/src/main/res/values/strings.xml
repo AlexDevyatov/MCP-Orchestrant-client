@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ИжГТУ Ассистент</string>
+    <string name="hint">Что ищем на istu.ru? (пример: расписание ИИТ)</string>
+    <string name="btn_run">Найти и обработать</string>
+    <string name="progress_search">🔍 Ищем…</string>
+    <string name="progress_summarize">🧠 Суммаризируем…</string>
+    <string name="progress_save">💾 Сохраняем…</string>
+    <string name="result_label">Результат</string>
+    <string name="error_empty_query">Введите поисковый запрос.</string>
+    <string name="error_network">Ошибка сети. Проверьте, что бэкенд запущен на http://10.0.2.2:8000</string>
+    <string name="error_unknown">Произошла ошибка: %s</string>
+</resources>

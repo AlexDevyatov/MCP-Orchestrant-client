@@ -1,0 +1,29 @@
+# Бэкенд
+/backend/.env
+/backend/outputs/
+__pycache__/
+*.py[cod]
+*.log
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Android
+/android/app/build/
+/android/build/
+/android/.gradle/
+/android/local.properties
+*.iml
+.idea/
+*.apk
+*.aab
+*.hprof
+
+# Общее
+.DS_Store
+*.log
